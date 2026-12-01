@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.theluckystrike/sec-edgar-filings-10k-8k-mcp",
+  "title": "SEC EDGAR Filings (10-K, 8-K, Form 4, XBRL) MCP",
+  "description": "Live U.S. SEC EDGAR 10-K, 10-Q, 8-K filings, Form 4 insider trades, and XBRL financial facts from data.sec.gov.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/theluckystrike/sec-edgar-filings-10k-8k-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sec-edgar-filings-10k-8k-mcp.lipmichal.workers.dev/mcp"
+    }
+  ]
+}
