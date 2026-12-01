@@ -3,12 +3,12 @@
   "name": "io.github.theluckystrike/sec-edgar-filings-10k-8k-mcp",
   "title": "SEC EDGAR Filings (10-K, 8-K, Form 4, XBRL) MCP",
   "description": "Live U.S. SEC EDGAR 10-K, 10-Q, 8-K filings, Form 4 insider trades, and XBRL facts (no API key).",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/sec-edgar-filings-10k-8k-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://www.mcpstamp.com/free-servers/",
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/sec-edgar-filings-10k-8k-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
