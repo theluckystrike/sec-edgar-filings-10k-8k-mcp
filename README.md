@@ -48,6 +48,11 @@ npm start
 
 All requests to `data.sec.gov` and `www.sec.gov` send a compliant `User-Agent` header (`McpStamp-SEC-EDGAR/1.0 (support@zovo.one)`). Edge caching on Cloudflare Workers applies strictly to HTTP 2xx responses so upstream errors are never cached. Every tool exposes read-only, non-destructive, open-world annotations and negotiates protocol version `2026-07-28` cleanly to `2025-11-25`.
 
-## More MCP servers and pro tools
+## More MCP Servers and Readiness Check
 
-Browse additional free live-data MCP servers at [mcpstamp.com/free-servers](https://www.mcpstamp.com/free-servers/). For commercial MCP servers built for production workflows, see the [Zovo Pro MCP Bundle](https://mcp.zovo.one/buy/bundle?src=sec-edgar). Need a custom MCP server or security audit? Visit [McpStamp Services](https://www.mcpstamp.com/services/?src=sec-edgar).
+This server is part of the public MCP directory maintained by MCPStamp and Zovo.
+
+- [Live server page and setup guide](https://www.mcpstamp.com/free-servers/sec-edgar-filings-10k-8k-mcp/) with hosted endpoint details and examples for this repo.
+- [Free MCP readiness checker](https://www.mcpstamp.com/check/) to score any MCP server for Claude, ChatGPT, and registry submission.
+- [MCP Readiness Audit ($490)](https://www.mcpstamp.com/services/#audit) for teams shipping a production server who want a hands-on security, schema, and store review.
+- [Zovo Pro MCP Bundle ($39 one-time)](https://mcp.zovo.one/buy/bundle?src=gh.sec-edgar-filings-10k-8k-mcp) with hosted commercial servers and priority endpoints.
